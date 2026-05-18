@@ -2,7 +2,6 @@
 
 A decoder-only Transformer language model trained from scratch on Paul Graham's essays. Implemented in PyTorch following the architecture from *Attention Is All You Need* (Vaswani et al., 2017).
 
-![Loss curve](training_curves.png)
 
 ## Highlights
 
