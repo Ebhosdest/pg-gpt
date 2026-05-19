@@ -1,7 +1,9 @@
 # PG-GPT
 
-A decoder-only Transformer language model trained from scratch on Paul Graham's essays. Implemented in PyTorch following the architecture from *Attention Is All You Need* (Vaswani et al., 2017).
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ebhosdest/pg-gpt/blob/main/pg_gpt.ipynb)
 
+
+A decoder-only Transformer language model trained from scratch on Paul Graham's essays. Implemented in PyTorch following the architecture from *Attention Is All You Need* (Vaswani et al., 2017).
 
 ## Highlights
 
